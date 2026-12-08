@@ -30,7 +30,7 @@ Coming soon! I'm currently preparing my Power BI dashboard projects.
 
 ## 📫 Connect With Me
 
-- GitHub: https://github.com/calvinnotcavin
+- GitHub: https://github.com/Calvinnocavin
 - LinkedIn: www.linkedin.com/in/ctys01
 
 
