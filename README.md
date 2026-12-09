@@ -59,7 +59,7 @@ This repository showcases my projects, technical skills and continuous learning 
 
    -  Tools & Technologies: Power BI Desktop, Power Query, DAX, Data Modelling
 
-    � View Project Repository
+    [View Project Repository]: (https://github.com/Calvinnocavin/sales-performance-analytics)
 
 
 ## 🎓 Certifications
