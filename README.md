@@ -47,19 +47,19 @@ This repository showcases my projects, technical skills and continuous learning 
 
 1. Olist E-Commerce Sales & Business Performance Analytics
 
-An interactive Power BI project analysing Brazilian e-commerce data, with a focus on sales performance, logistics efficiency and customer insights.
+   An interactive Power BI project analysing Brazilian e-commerce data, with a focus on sales performance, logistics efficiency and customer insights.
 
-Key Areas:
+   Key Areas:
 
-Sales Performance & Geographical Distribution
+   -  Sales Performance & Geographical Distribution
 
-Logistics & Delivery Performance
+   -  Logistics & Delivery Performance
 
-Customer Satisfaction & Product Insights
+   -  Customer Satisfaction & Product Insights
 
-Tools & Technologies: Power BI Desktop, Power Query, DAX, Data Modelling
+   -  Tools & Technologies: Power BI Desktop, Power Query, DAX, Data Modelling
 
-🔗 View Project Repository
+    � View Project Repository
 
 
 ## 🎓 Certifications
