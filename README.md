@@ -16,31 +16,31 @@ This repository showcases my projects, technical skills and continuous learning 
 
 1. Business Intelligence & Data Visualisation
 
-Microsoft Power BI
+-  Microsoft Power BI
 
-Dashboard Development
+-  Dashboard Development
 
-Data Visualisation
+-  Data Visualisation
 
-KPI Reporting
+-  KPI Reporting
 
 2. Data Preparation & Modelling
 
-Power Query
+-  Power Query
 
-DAX
+-  DAX
 
-Data Cleaning & Transformation
+-  Data Cleaning & Transformation
 
-Data Modelling & Relationships
+-  Data Modelling & Relationships
 
 3. Data & Programming
 
-SQL
+-  SQL
 
-Microsoft Excel
+-  Microsoft Excel
 
-Python
+-  Python
 
 
 ## 📊 My Projects
@@ -64,17 +64,17 @@ Tools & Technologies: Power BI Desktop, Power Query, DAX, Data Modelling
 
 ## 🎓 Certifications
 
-Microsoft Certified: Power BI Data Analyst Associate (PL-300)
+-  Microsoft Certified: Power BI Data Analyst Associate (PL-300)
 
-IBM Data Analysis with Python – Coursera
+-  IBM Data Analysis with Python – Coursera
 
-IBM Machine Learning with Python – Coursera
+-  IBM Machine Learning with Python – Coursera
 
 
 ## 📫 Connect With Me
 
-- GitHub: https://github.com/Calvinnocavin
-- LinkedIn: www.linkedin.com/in/ctys01
+-   GitHub: https://github.com/Calvinnocavin
+-   LinkedIn: www.linkedin.com/in/ctys01
 
 
 
