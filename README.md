@@ -1,32 +1,75 @@
 # powerbi-data-analytics-portfolio
+
 My Data Analytics and Power BI Projects
+
 
 # Hi, I'm Calvin! 👋
 
 Welcome to my Data Analytics Portfolio!
 
-I'm passionate about transforming raw data into meaningful insights through data analysis and visualization.
+I'm an Industrial Mathematics graduate with an interest in Business Intelligence and data analytics. I enjoy working with data to uncover meaningful insights and translate them into clear, interactive visualisations that support business understanding and decision-making.
 
-This repository showcases my learning journey and projects in data analytics.
+This repository showcases my projects, technical skills and continuous learning journey in data analytics and Business Intelligence.
+
 
 ## 🛠️ Skills & Tools
 
-- Power BI
-- Microsoft Excel
-- Microsoft SQL server
-- Data Visualization
-- Data Analytics
+1. Business Intelligence & Data Visualisation
+
+Microsoft Power BI
+
+Dashboard Development
+
+Data Visualisation
+
+KPI Reporting
+
+2. Data Preparation & Modelling
+
+Power Query
+
+DAX
+
+Data Cleaning & Transformation
+
+Data Modelling & Relationships
+
+3. Data & Programming
+
+SQL
+
+Microsoft Excel
+
+Python
+
 
 ## 📊 My Projects
 
-Coming soon! I'm currently preparing my Power BI dashboard projects.
+1. Olist E-Commerce Sales & Business Performance Analytics
 
-## 🎯 Goals
+An interactive Power BI project analysing Brazilian e-commerce data, with a focus on sales performance, logistics efficiency and customer insights.
 
-- Build practical data analytics projects
-- Improve my skills in Power BI and data visualization
-- Develop my knowledge of SQL and Python
-- Turn data into meaningful business insights
+Key Areas:
+
+Sales Performance & Geographical Distribution
+
+Logistics & Delivery Performance
+
+Customer Satisfaction & Product Insights
+
+Tools & Technologies: Power BI Desktop, Power Query, DAX, Data Modelling
+
+🔗 View Project Repository
+
+
+## 🎓 Certifications
+
+Microsoft Certified: Power BI Data Analyst Associate (PL-300)
+
+IBM Data Analysis with Python – Coursera
+
+IBM Machine Learning with Python – Coursera
+
 
 ## 📫 Connect With Me
 
