@@ -3,7 +3,7 @@
 My Data Analytics and Power BI Projects
 
 
-# Hi, I'm Calvin! 👋
+# Hi, Calvin is HERE! 👋
 
 Welcome to my Data Analytics Portfolio!
 
