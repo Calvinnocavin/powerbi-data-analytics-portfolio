@@ -61,6 +61,21 @@ This repository showcases my projects, technical skills and continuous learning 
 
     [View Project Repository](https://github.com/Calvinnocavin/sales-performance-analytics)
 
+2. Retail Sales & Inventory Performance Analytics
+
+   A Power BI project analysing retail sales transactions and inventory records, focusing on sales performance, product and store contributions, returns
+   and inventory distribution.
+
+   Key Areas:
+
+   * Sales Performance & Profitability Analysis
+   * Product & Store Performance
+   * Returns Analysis
+   * Inventory Distribution & Stock Status
+   * Tools & Technologies: Power BI Desktop, Power Query, DAX, Data Modelling
+
+[View Project Repository](YOUR-RETAIL-REPOSITORY-LINK)
+
 
 ## 🎓 Certifications
 
