@@ -7,7 +7,7 @@ My Data Analytics and Power BI Projects
 
 Welcome to my Data Analytics Portfolio!
 
-I'm an Industrial Mathematics graduate with an interest in business intelligence and data analytics. I enjoy working with data to uncover meaningful insights and translate them into clear, interactive visualisations that support business understanding and decision-making.
+I am an Industrial Mathematics graduate with an interest in business intelligence and data analytics. I enjoy working with data to uncover meaningful insights and translate them into clear, interactive visualisations that support business understanding and decision-making.
 
 This repository showcases my projects, technical skills and continuous learning journey in data analytics and business intelligence.
 
