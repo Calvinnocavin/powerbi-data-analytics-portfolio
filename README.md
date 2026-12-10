@@ -74,7 +74,7 @@ This repository showcases my projects, technical skills and continuous learning 
    * Inventory Distribution & Stock Status
    * Tools & Technologies: Power BI Desktop, Power Query, DAX, Data Modelling
 
-[View Project Repository](YOUR-RETAIL-REPOSITORY-LINK)
+   [View Project Repository](YOUR-RETAIL-REPOSITORY-LINK)
 
 
 ## 🎓 Certifications
