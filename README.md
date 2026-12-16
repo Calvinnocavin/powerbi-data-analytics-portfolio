@@ -81,6 +81,8 @@ This repository showcases my projects, technical skills and continuous learning 
 
 -  Microsoft Certified: Power BI Data Analyst Associate (PL-300)
 
+-  Microsoft Certified: Fabric Analytics Engineer Associate (DP-600)
+
 -  IBM Data Analysis with Python – Coursera
 
 -  IBM Machine Learning with Python – Coursera
