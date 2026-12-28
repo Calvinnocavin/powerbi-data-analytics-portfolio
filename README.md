@@ -1,4 +1,4 @@
-# powerbi-data-analytics-portfolio
+# calvin-data-analytics-portfolio
 
 My Data Analytics and Power BI Projects
 
@@ -76,6 +76,21 @@ This repository showcases my projects, technical skills and continuous learning 
 
    [View Project Repository](https://github.com/Calvinnocavin/retail-sales-inventory-analytics)
 
+3. Music Listening Analytics
+
+   An end-to-end data analytics project using ListenBrainz public listening statistics, focusing on music rankings and monthly listening activity trends through      Python and SQL Server.
+
+   Key Areas:
+
+   - API Data Extraction & Transformation
+   - Data Cleaning & Validation using Python and Pandas
+   - SQL Database Development & Data Validation
+   - Music Rankings Analysis
+   - Monthly Listening Activity, MoM & YoY Analysis
+   - Tools & Technologies: Python, Pandas, Microsoft SQL Server, SSMS
+
+   [View Project Repository](https://github.com/Calvinnocavin/music-listening-analytics)
+
 
 ## 🎓 Certifications
 
@@ -90,7 +105,6 @@ This repository showcases my projects, technical skills and continuous learning 
 
 ## 📫 Connect With Me
 
--   GitHub: https://github.com/Calvinnocavin
 -   LinkedIn: www.linkedin.com/in/ctys01
 
 
